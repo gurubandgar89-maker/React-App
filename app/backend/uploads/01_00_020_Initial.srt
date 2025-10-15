@@ -1,0 +1,4 @@
+1
+00:00:00,000 --> 00:00:04,900
+Review the learning objectives for this module, then select the first lesson to begin.
+

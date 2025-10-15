@@ -1,0 +1,20 @@
+1
+00:00:00,000 --> 00:00:05,260
+Unlike the conscious and less conscious persona graphs which are objective, the preference
+
+2
+00:00:05,260 --> 00:00:06,900
+flow graph is subjective.
+
+3
+00:00:07,480 --> 00:00:12,000
+It describes the movement between the less conscious persona graph, how someone may
+
+4
+00:00:12,000 --> 00:00:17,140
+react, to the conscious persona graph, how someone wants to act in different environments.
+
+5
+00:00:17,140 --> 00:00:20,140
+Select the button to review energy movement.
+

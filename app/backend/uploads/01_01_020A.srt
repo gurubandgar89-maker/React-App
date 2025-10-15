@@ -1,0 +1,24 @@
+1
+00:00:00,000 --> 00:00:05,180
+Imagine you have a bucket of paint for each colour energy, and your goal is to scoop a
+
+2
+00:00:05,180 --> 00:00:06,380
+cup of paint from each one.
+
+3
+00:00:06,900 --> 00:00:10,880
+The buckets that are full are easy to draw from, while the ones that are nearly empty
+
+4
+00:00:10,880 --> 00:00:12,360
+take more effort to access.
+
+5
+00:00:13,140 --> 00:00:17,980
+Colour energies work the same way, some are more readily available to you, while others
+
+6
+00:00:17,980 --> 00:00:20,080
+may require more effort to tap into.
+

@@ -1,0 +1,12 @@
+1
+00:00:00,000 --> 00:00:03,860
+Which persona may shed light into our potential blind spots?
+
+2
+00:00:04,480 --> 00:00:07,200
+Select the best persona that includes this characteristic.
+
+3
+00:00:07,880 --> 00:00:09,640
+Select the Submit button when you are done.
+

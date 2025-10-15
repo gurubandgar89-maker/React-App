@@ -1,0 +1,5 @@
+Unlike the conscious and less conscious persona graphs which are objective, the preference
+flow graph is subjective.
+It describes the movement between the less conscious persona graph, how someone may
+react, to the conscious persona graph, how someone wants to act in different environments.
+Select the button to review energy movement.

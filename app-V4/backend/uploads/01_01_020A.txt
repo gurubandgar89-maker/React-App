@@ -1,0 +1,6 @@
+Imagine you have a bucket of paint for each colour energy, and your goal is to scoop a
+cup of paint from each one.
+The buckets that are full are easy to draw from, while the ones that are nearly empty
+take more effort to access.
+Colour energies work the same way, some are more readily available to you, while others
+may require more effort to tap into.

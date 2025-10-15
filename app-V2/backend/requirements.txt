@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+aiofiles
+pydantic
+requests
+openai
+# optional for local whisper
+# whisper
